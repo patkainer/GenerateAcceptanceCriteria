@@ -6,10 +6,9 @@ os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"
 
 import glob
 import re
-import base64
 import PyPDF2
 from bs4 import BeautifulSoup
-import matplotlib.pyplot as plt
+
 
 # Embeddings & Suche
 from sentence_transformers import SentenceTransformer
